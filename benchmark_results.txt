@@ -1,0 +1,20 @@
+EMERGENCY PRIORITY MANAGEMENT SYSTEM
+BENCHMARK RESULTS
+
+PATIENT COUNT: 1,000
+SortedArray | Insert: 0.001345s | Remove: 0.000125s
+MaxHeap     | Insert: 0.000543s | Remove: 0.002973s
+Linear Search: 0.019698s
+Hash Table:    0.000757s
+
+PATIENT COUNT: 10,000
+SortedArray | Insert: 0.020535s | Remove: 0.002162s
+MaxHeap     | Insert: 0.005244s | Remove: 0.042963s
+Linear Search: 0.176938s
+Hash Table:    0.000758s
+
+PATIENT COUNT: 100,000
+SortedArray | Insert: 0.678224s | Remove: 0.014628s
+MaxHeap     | Insert: 0.053078s | Remove: 0.658664s
+Linear Search: 1.928682s
+Hash Table:    0.000756s
